@@ -1,12 +1,25 @@
-# English Grammar In Use
+# English Grammar In Use · Level 1
+
+[![Android APK yuklab olish](https://img.shields.io/badge/Android-APK_yuklab_olish_v1.2.6-BA2034?style=for-the-badge&logo=android&logoColor=white)](https://github.com/nnalouddin/English-Grammar-in-Use/releases/download/v1.2.6/English-Grammar-In-Use-1.2.6.apk)
+
+**[APKni bevosita yuklab olish](https://github.com/nnalouddin/English-Grammar-in-Use/releases/download/v1.2.6/English-Grammar-In-Use-1.2.6.apk)** · [Releases](https://github.com/nnalouddin/English-Grammar-in-Use/releases/tag/v1.2.6)
+
+Android 8.0+ · 114 ta dars · 437 ta mashq kartasi · 8 379 ta lug‘at kartochkasi · 3 586 ta test savoli
 
 Ingliz tili grammatikasini telefonda o‘rganish uchun Flutter ilovasi. Darsni o‘qing, inglizcha gaplarni tinglang, mashqlarni bajaring va xatolaringizni takrorlang. Natijalar telefondagi SQLite bazasida saqlanadi. Hisob ochish va server kerak emas.
 
-**Ochiq demo** bitta mustaqil darsni o‘z ichiga oladi. Unda `am / is / are` mavzusi, uchta lug‘at kartochkasi, ikkita mashq, ikkita tarjima topshirig‘i va o‘nta test savoli bor. Shaxsiy 114 darslik to‘plam, kitob fayllari, tayyor APK va imzolash kalitlari repozitoriyga kiritilmagan. Bu mustaqil loyiha.
-
-[Androidga o‘rnatish](#androidga-ornatish) · [Birinchi dars](#birinchi-dars) · [Ovoz](#ovoz) · [Zaxira nusxa](#zaxira-nusxa) · [Yangi dars](#yangi-dars) · [Muammolar](#muammolar)
-
 ## Androidga o‘rnatish
+
+1. Android telefoningizda yuqoridagi **APKni bevosita yuklab olish** havolasini bosing. Kompyuter kerak emas.
+2. Yuklangan **English-Grammar-In-Use-1.2.6.apk** faylini oching. Android ruxsat so‘rasa, faqat faylni ochgan dastur uchun o‘rnatishga vaqtincha ruxsat bering. O‘rnatgach ruxsatni o‘chirishingiz mumkin.
+3. **O‘rnatish** yoki **Yangilash** tugmasini bosing. Oldingi versiyada natijalar bo‘lsa, avval zaxira oling. Grammar Demo alohida ilova. Uning ma’lumotlari avtomatik ko‘chmaydi.
+4. Ilovani oching va **Darslar → Unit 1** ni tanlang. Ovoz uchun [English US paketini sozlang](#ovoz).
+
+SHA-256 · `1b1708fd7d7024e1c135e9efc3415aa9ed550c477ede2e2e3a20493e8103c07c`
+
+[Dars menyusi](docs/Menyu.png) · [Mashq kartasi](docs/Mashq.png) · [Zaxira nusxa](#zaxira-nusxa)
+
+## Dasturchilar uchun
 
 Birinchi yig‘ish uchun kompyuter va paketlarni yuklashga internet kerak bo‘lishi mumkin. Darslar APK ichida saqlanadi. Telefon Android 8.0 yoki yangiroq versiyada ishlashi kerak.
 
@@ -47,7 +60,7 @@ flutter devices
 flutter run
 ```
 
-Bir nechta qurilma bo‘lsa, masalan, `flutter run -d emulator-5554` buyrug‘idagi identifikatorni o‘zingizning qurilmangizga almashtiring. Android menyusida ilova **Grammar Demo** nomi bilan chiqadi. Uning identifikatori `uz.grammar.grammar_mobile.demo`.
+Bir nechta qurilma bo‘lsa, masalan, `flutter run -d emulator-5554` buyrug‘idagi identifikatorni o‘zingizning qurilmangizga almashtiring. Android menyusida ilova **English Grammar In Use** nomi bilan chiqadi. Uning identifikatori `uz.grammar.grammar_mobile`.
 
 ### 4. APK faylini olish
 
@@ -65,7 +78,7 @@ Bu sinov uchun yig‘ilgan APK. Release yaratishda o‘z kalitingiz bilan imzola
 
 ### iPhone
 
-`ios/` papkasida Flutter iOS loyihasi bor. Mac, Xcode va mos Apple imzolash sozlamalari kerak. `flutter pub get` dan so‘ng Xcode’da `ios/Runner.xcworkspace` ni oching. Runner → Signing & Capabilities bo‘limida jamoani hamda o‘zingizning Bundle Identifier qiymatingizni tanlang. Qurilmani tanlab Run tugmasini bosing. Ushbu demo iPhone’da sinovdan o‘tkazilmagan.
+`ios/` papkasida Flutter iOS loyihasi bor. Mac, Xcode va mos Apple imzolash sozlamalari kerak. `flutter pub get` dan so‘ng Xcode’da `ios/Runner.xcworkspace` ni oching. Runner → Signing & Capabilities bo‘limida jamoani hamda o‘zingizning Bundle Identifier qiymatingizni tanlang. Qurilmani tanlab Run tugmasini bosing. Ushbu versiya iPhone’da sinovdan o‘tkazilmagan.
 
 ## Birinchi dars
 
@@ -74,10 +87,10 @@ Bu sinov uchun yig‘ilgan APK. Release yaratishda o‘z kalitingiz bilan imzola
 | Bo‘lim | Qanday foydalaniladi |
 | --- | --- |
 | 01 · Darsning to‘liq izohi | Jadvalni o‘qing. `I` bilan `am`, `he / she / it` bilan `is` ishlatilishiga e’tibor bering. |
-| 02 · Darsga oid lug‘atlar | Kartochkani tanlang, ma’nosini eslang va tarjimani oching. `darvoza` uchun `gate` deb yozing. Xato so‘zlar takrorlashga qaytadi. |
-| 03 · Exercises | 1.1 kartasida barcha javoblarni tartib bilan `am`, `is`, `are` deb kiriting. **Tekshirish** tugmasi butun kartani baholaydi. 1.2 da qisqa shakllarni yozing. |
-| 04 · Questions for checking | “Darvoza ochiqmi?” savolini `Is the gate open?` deb tarjima qiling. |
-| 05 · Translate into English | “Biz tayyormiz” uchun `We are ready.` yoki `We're ready.` ni sinab ko‘ring. |
+| 02 · Darsga oid lug‘atlar | Kartochkani tanlang, ma’nosini eslang va tarjimani oching. `haqida` uchun `about` deb yozing. Xato so‘zlar takrorlashga qaytadi. |
+| 03 · Exercises | 1.1 da qisqa shakllarni yozing. Masalan, `she is` → `she’s`. 1.2 da am, is yoki are ni yozing. **Tekshirish** butun kartani baholaydi. |
+| 04 · Questions for checking | 2-bandda “Jennifer sichqonlardan qo‘rqadi” uchun `Jennifer is afraid of mice.` yozing. |
+| 05 · Translate into English | O‘zbekcha yoki ruscha matnni tanlang va barcha gaplarni inglizchaga tarjima qiling. |
 | 06 · Test | O‘nta savolga javob bering. Kamida 7 ta to‘g‘ri javob 70% beradi. Yakunda xatolarni ko‘ring. |
 
 Mashq raqami butun kartani bildiradi. Kartani pastga surib barcha bandlarni ko‘rasiz. Xato javob ostida namuna chiqadi. Erkin javobli bandlar ballga kirmaydi. Tarjima tekshiruvi saqlangan javoblar bilan taqqoslaydi. Mazmunan to‘g‘ri boshqa tarjima ham ro‘yxatda bo‘lmasa, farq sifatida ko‘rsatilishi mumkin.
@@ -99,15 +112,11 @@ Dars menyusida xatcho‘p qo‘ying, shaxsiy eslatma yozing va tugatgach **Dars 
 
 Tiklash uchun mos darslar to‘plamini o‘rnating. **Sozlamalar → Nusxadan tiklash** orqali faylni tanlang. Tasdiqlash joriy natijalarni almashtiradi. Darslar va rasmlar zaxiraga kirmaydi. Faylda shaxsiy eslatma va javoblar bo‘lishi mumkin. Uni ochiq repozitoriyga yuklamang.
 
-## Yangi dars
+## Darslarni tahrirlash
 
-O‘zingiz yaratgan yoki foydalanishga ruxsatingiz bo‘lgan matn va rasmlarni qo‘shing. Barcha JSON fayllari UTF-8 formatida yoziladi.
+Loyihada 114 ta dars bor. Misol uchun [2-dars](assets/units/2.json), [katalog](assets/index.json) va [tarjimalar](assets/units/translations.json) fayllarini oching. Tarjimalarda har bir dars uchun birinchi ro‘yxat nazorat savollarini, ikkinchisi tarjima mashqlarini saqlaydi. Katalogda test va so‘zlar sonini ham yangilang.
 
-1. [Birinchi dars](assets/units/1.json) nusxasini `assets/units/2.json` sifatida saqlang. Sarlavha, izohlar, testlar, lug‘at va mashqlarni almashtiring.
-2. [Katalog](assets/index.json) ichidagi birinchi ro‘yxatga yangi dars satrini qo‘shing. Fayl nomlari 1 dan boshlanadi va ketma-ket bo‘ladi. Satr shakli `[sarlavha, izohlar, misollar, 0, 0, testlar, so‘zlar, 0, 0, 0]`. Sarlavhadan keyingi sonlar tegishli ro‘yxatlar uzunligidir.
-3. [Tarjimalar](assets/units/translations.json) fayliga `"2"` kaliti ostida ikkita bo‘sh bo‘lmagan ro‘yxat qo‘shing. Birinchisi nazorat, ikkinchisi tarjima mashqlari uchun.
-4. Mahalliy dars fayllari tasodifan ommaga chiqmasligi uchun yangi raqamli fayllar Git tomonidan e’tiborsiz qoldiriladi. Ochiq namuna qo‘shmoqchi bo‘lsangiz, `.gitignore` ga `!/assets/units/2.json` satrini qo‘shing.
-5. `flutter test` va `flutter analyze` ni bajaring. Aktivlar yangilanishi uchun ilovani to‘xtatib, `flutter run` orqali qayta oching.
+Quyidagi mashq shakli 2–114-darslarga tegishli. 1-dars [alohida o‘qiladi](lib/exercises.dart). Darslar sonini o‘zgartirsangiz, koddagi 114 darsga mos chegaralar, test tanlash va sinovlarni ham moslang. Tahrirdan keyin `flutter analyze` va `flutter test` ni bajaring.
 
 ### Ma’lumotlar shakli
 
@@ -146,7 +155,7 @@ Oxirgi ikkita maydon talaffuz va qo‘shimcha izoh uchun.
 
 Har bir darsga kamida 10 ta savol qo‘shing. Besh variant va A–E oralig‘idagi bitta to‘g‘ri javob kerak. Savollar va kartalar tartibini o‘zgartirish oldingi natijalar bilan bog‘lanishga ta’sir qilishi mumkin.
 
-**Rasm qo‘shish** uchun `assets/pics/` papkasini yarating, rasmni joylang va `pubspec.yaml` dagi `flutter → assets` ro‘yxatiga `- assets/pics/` qo‘shing. `assets/index.json` ning ikkinchi ro‘yxatiga faqat fayl nomini kiriting. Masalan, `["gate.png"]` uchun `0` raqami shu rasmga murojaat qiladi.
+**Rasm qo‘shish** uchun `assets/pics/` papkasiga o‘ting, rasmni joylang. `assets/index.json` ning ikkinchi ro‘yxatiga faqat fayl nomini kiriting. Masalan, `["gate.png"]` uchun `0` raqami shu rasmga murojaat qiladi.
 
 ## Kod tuzilishi
 
@@ -158,7 +167,7 @@ Har bir darsga kamida 10 ta savol qo‘shing. Besh variant va A–E oralig‘ida
 | [translate.dart](lib/translate.dart) | Tarjimalarni solishtirish va xatolarni ko‘rsatish |
 | [quiz.dart](lib/quiz.dart) | Testlar, takrorlash va lug‘at |
 | [settings.dart](lib/settings.dart) | Statistika, sozlamalar, zaxira nusxa |
-| [demo_test.dart](test/demo_test.dart) | Katalog va ekran sinovlari |
+| [widget_test.dart](test/widget_test.dart) | Katalog va ekran sinovlari |
 
 ## Muammolar
 
@@ -171,3 +180,4 @@ Har bir darsga kamida 10 ta savol qo‘shing. Besh variant va A–E oralig‘ida
 | Yangi APK avvalgisi ustiga o‘rnatilmayapti | Paket identifikatori va imzolash kalitini solishtiring. Zaxira olmasdan ilovani o‘chirmang. |
 
 Xato haqida [Issues](https://github.com/nnalouddin/English-Grammar-in-Use/issues) bo‘limiga yozishda qurilma modeli, tizim versiyasi, dars raqami, bajarilgan qadamlar va kutilgan natijani kiriting. Shaxsiy ma’lumotlar, imzo kalitlari va zaxira fayllarini biriktirmang.
+

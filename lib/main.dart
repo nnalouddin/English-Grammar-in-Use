@@ -351,7 +351,7 @@ class _Shell extends State<Shell> {
 }
 
 int get completed => List.generate(
-  catalog.length,
+  114,
   (i) => i + 1,
 ).where((u) => mem['done:$u'] == true).length;
 Widget home(BuildContext c) {
@@ -361,7 +361,7 @@ Widget home(BuildContext c) {
     h('English Grammar In Use', 25),
     const SizedBox(height: 7),
     Text(
-      'LEVEL 1    /    ${catalog.length} ${l("ta dars", "уроков", "lessons")}',
+      'LEVEL 1    /    114 ${l("ta dars", "уроков", "lessons")}',
       style: TextStyle(color: accent(c), fontWeight: FontWeight.bold),
     ),
     gap,
@@ -466,7 +466,7 @@ Widget home(BuildContext c) {
       l('Test ishlash', 'Тесты', 'Tests'),
       () => testsMenu(u),
       icon: Icons.check,
-      end: const Text('→'),
+      end: const Text('10 / 30  →'),
     ),
     if (due.isNotEmpty)
       tile(
@@ -480,7 +480,7 @@ Widget home(BuildContext c) {
       icon: Icons.translate,
     ),
     Text(
-      '${l("Tugallangan darslar", "Пройдено", "Completed")}    $completed / ${catalog.length}',
+      '${l("Tugallangan darslar", "Пройдено", "Completed")}    $completed / 114',
     ),
   ]);
 }
@@ -540,7 +540,7 @@ class _Library extends State<Library> {
   @override
   Widget build(BuildContext c) {
     final ids = [
-      for (int i = 1; i <= catalog.length; i++)
+      for (int i = 1; i <= 114; i++)
         if (('$i ${title(i)}').toLowerCase().contains(query) &&
             (!marked || mem['mark:$i'] == true))
           i,
@@ -648,8 +648,7 @@ class _Unit extends State<Unit> {
           }),
           title: Text(l('Dars tugallandi', 'Урок пройден', 'Completed')),
         ),
-        if (u < catalog.length)
-          tile('Unit ${u + 1}   →', () => openUnit(u + 1)),
+        if (u < 114) tile('Unit ${u + 1}   →', () => openUnit(u + 1)),
       ]),
       actions: [
         IconButton(

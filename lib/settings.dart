@@ -8,7 +8,7 @@ Widget stats(BuildContext c) {
     days++;
   }
   final units = List.generate(
-    catalog.length,
+    114,
     (i) => i + 1,
   ).where((u) => val('tries:$u') > 0).toList();
   int count(String prefix) => units.fold(0, (a, u) => a + val('$prefix:$u'));
@@ -23,9 +23,9 @@ Widget stats(BuildContext c) {
     gap,
     box(
       col([
-        h('$completed / ${catalog.length}'),
+        h('$completed / 114'),
         gap,
-        LinearProgressIndicator(value: completed / catalog.length, color: red),
+        LinearProgressIndicator(value: completed / 114, color: red),
         gap,
         Text('${l("Ketma-ket kunlar", "Дней подряд", "Day streak")} · $days'),
         Text('${l("To‘g‘ri javoblar", "Верно", "Correct")} · $ok / $total'),
@@ -179,7 +179,7 @@ Future<void> backup(BuildContext c, bool restore) async {
         throw const FormatException();
       }
       final v = Map<String, dynamic>.from(data['progress']);
-      if ((v['last'] ?? 1) < 1 || (v['last'] ?? 1) > catalog.length) {
+      if ((v['last'] ?? 1) < 1 || (v['last'] ?? 1) > 114) {
         throw const FormatException();
       }
       if (!c.mounted) return;

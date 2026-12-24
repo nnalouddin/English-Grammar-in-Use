@@ -16,7 +16,22 @@ bool exerciseMatch(String input, List answers, {bool short = false}) {
   return s.isNotEmpty && answers.cast<String>().any((a) => clean(a) == s);
 }
 
-List exerciseGroups(int u, List d) => d[3];
+List exerciseGroups(int u, List d) {
+  if (u != 1) return d[3];
+  final List a = d[1][3];
+  return [
+    for (int i = 0; i < 6; i++)
+      [
+        roman[i],
+        a[unitOneStarts[i]][0],
+        if (i == 3 || i == 4) [a[unitOneStarts[i]][1].first] else [],
+        [
+          for (int j = unitOneStarts[i]; j < unitOneStarts[i + 1]; j++)
+            [a[j][1].last, a[j][2], i == 3],
+        ],
+      ],
+  ];
+}
 
 class ExerciseBook extends StatefulWidget {
   final int u;
@@ -33,7 +48,8 @@ class _ExerciseBook extends State<ExerciseBook> {
   late int b = widget.initial ?? val('book:$u').clamp(0, groups.length - 1);
   List get g => groups[b];
   List get rows => g[3];
-  String id(int j) => 'ex125:$u:${g[0]}:$j';
+  String id(int j) =>
+      u == 1 ? 'prac:1:3:${unitOneStarts[b] + j}' : 'ex125:$u:${g[0]}:$j';
   final checked = <String, bool>{};
   void jump(int i) {
     halt();
@@ -46,11 +62,13 @@ class _ExerciseBook extends State<ExerciseBook> {
       for (int j = 0; j < rows.length; j++) {
         final k = id(j), r = rows[j];
         final String value = mem[k] ?? '';
-        final ok = exerciseMatch(
-          value,
-          r[1],
-          short: g[1].toString().toLowerCase().contains('short form'),
-        );
+        final ok = u == 1
+            ? unitOneCorrect(unitOneStarts[b] + j, value, r[1])
+            : exerciseMatch(
+                value,
+                r[1],
+                short: g[1].toString().toLowerCase().contains('short form'),
+              );
         checked[k] = ok;
         if (!r[2]) put('ok:$k', ok);
       }

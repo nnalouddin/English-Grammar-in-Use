@@ -74,8 +74,8 @@ Widget audio(String s) => IconButton(
 Future<void> lookup(BuildContext c, String token) async {
   String w = norm(token);
   List? found;
-  for (int i = 0; i < catalog.length; i++) {
-    final v = (await load((last - 1 + i) % catalog.length + 1))[1][5] as List;
+  for (int i = 0; i < 114; i++) {
+    final v = (await load((last - 1 + i) % 114 + 1))[1][5] as List;
     for (List a in v) {
       if (norm(a[0]) == w ||
           norm(a[0].toString().replaceAll(RegExp(r'\(.*?\)'), '')) == w) {
@@ -324,4 +324,20 @@ class _Reader extends State<Reader> {
       ],
     ),
   );
+}
+
+const unitOneStarts = [0, 6, 14, 21, 28, 34, 43];
+const roman = ['I', 'II', 'III', 'IV', 'V', 'VI'];
+bool unitOneCorrect(int index, String input, List answers) {
+  if (index < 6) {
+    String clean(String s) => s
+        .trim()
+        .toLowerCase()
+        .replaceAll(RegExp('[’‘ʼ]'), "'")
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .replaceAll(RegExp(r'[.!?]+$'), '');
+    return answers.any((s) => clean(s) == clean(input));
+  }
+  if (index >= 21 && index < 28) return false;
+  return answers.any((s) => norm(s) == norm(input));
 }

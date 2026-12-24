@@ -14,7 +14,8 @@
 !/assets/index.json
 !/assets/units/
 /assets/units/*
-!/assets/units/1.json
+!/assets/units/[0-9]*.json
+!/assets/pics/
 !/assets/units/translations.json
 **/build/
 **/.gradle/
@@ -38,3 +39,4 @@
 **/flutter_export_environment.sh
 **/GeneratedPluginRegistrant.*
 **/.kotlin/
+!/docs/

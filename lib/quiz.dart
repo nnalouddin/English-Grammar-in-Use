@@ -321,7 +321,7 @@ List<String> dueList() => [
       e.key.substring(4),
 ];
 Future<void> testsMenu(int u) async {
-  int first = min(max(1, catalog.length - 9), 1 + ((u - 1) ~/ 10) * 10);
+  int first = min(105, 1 + ((u - 1) ~/ 10) * 10);
   await go(
     page(
       'Unit $u  /  Test',
@@ -336,20 +336,18 @@ Future<void> testsMenu(int u) async {
           () => startQuiz(awaitIds(u, 999), 'all$u'),
           sub: l('Barcha savollar', 'Все вопросы', 'All questions'),
         ),
-        if (catalog.length >= 10)
-          tile(
-            'Unit $first–${first + 9}  ·  30',
-            () => startQuiz([
-              for (int j = first; j < first + 10; j++) ...awaitIds(j, 3),
-            ], 'block$first'),
-          ),
+        tile(
+          'Unit $first–${first + 9}  ·  30',
+          () => startQuiz([
+            for (int j = first; j < first + 10; j++) ...awaitIds(j, 3),
+          ], 'block$first'),
+        ),
         tile(
           l('Darajani aniqlash', 'Определить уровень', 'Placement test'),
-          () => startQuiz(
-            [for (int j = 1; j <= catalog.length; j++) ...awaitIds(j, 999)]
-              ..shuffle(),
-            'placement',
-          ),
+          () => startQuiz([
+            for (int j = 0; j < 30; j++)
+              ...awaitIds(1 + (j * 113 / 29).round(), 1),
+          ], 'placement'),
         ),
         if (dueList().isNotEmpty)
           tile(
@@ -368,7 +366,6 @@ List<String> awaitIds(int u, int count) {
 }
 
 Future<void> startQuiz(List<String> ids, String mode) async {
-  if (mode == 'placement') ids = ids.take(30).toList();
   final prev = mem['run:$mode'];
   List<String> order = prev == null ? ids : List<String>.from(prev[0]);
   if (order.isEmpty) return;
