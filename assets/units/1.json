@@ -1,0 +1,242 @@
+[
+  "Am, is, are",
+  [
+    [
+      "Hozirgi zamonda to be fe’li egaga qarab o‘zgaradi.",
+      [
+        [
+          "I",
+          "am"
+        ],
+        [
+          "he / she / it",
+          "is"
+        ],
+        [
+          "you / we / they",
+          "are"
+        ]
+      ]
+    ],
+    [
+      "I am ready.",
+      "The gate is open.",
+      "We are early."
+    ],
+    [],
+    [],
+    [
+      [
+        [
+          "I … ready."
+        ],
+        [
+          "am",
+          "is",
+          "are",
+          "be",
+          "being"
+        ],
+        "A"
+      ],
+      [
+        [
+          "Two buses … here."
+        ],
+        [
+          "is",
+          "are",
+          "be",
+          "being",
+          "am"
+        ],
+        "B"
+      ],
+      [
+        [
+          "My cup … empty."
+        ],
+        [
+          "are",
+          "be",
+          "being",
+          "am",
+          "is"
+        ],
+        "E"
+      ],
+      [
+        [
+          "You … early."
+        ],
+        [
+          "be",
+          "being",
+          "am",
+          "is",
+          "are"
+        ],
+        "E"
+      ],
+      [
+        [
+          "… the gate open?"
+        ],
+        [
+          "being",
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "C"
+      ],
+      [
+        [
+          "… I next?"
+        ],
+        [
+          "am",
+          "is",
+          "are",
+          "be",
+          "being"
+        ],
+        "A"
+      ],
+      [
+        [
+          "The twins … at home."
+        ],
+        [
+          "is",
+          "are",
+          "be",
+          "being",
+          "am"
+        ],
+        "B"
+      ],
+      [
+        [
+          "We … a team."
+        ],
+        [
+          "are",
+          "be",
+          "being",
+          "am",
+          "is"
+        ],
+        "A"
+      ],
+      [
+        [
+          "The sky … clear."
+        ],
+        [
+          "be",
+          "being",
+          "am",
+          "is",
+          "are"
+        ],
+        "D"
+      ],
+      [
+        [
+          "… she your coach?"
+        ],
+        [
+          "being",
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "C"
+      ]
+    ],
+    [
+      [
+        "gate",
+        "darvoza",
+        "дарвоза",
+        "ворота",
+        "",
+        ""
+      ],
+      [
+        "empty",
+        "bo‘sh",
+        "бўш",
+        "пустой",
+        "",
+        ""
+      ],
+      [
+        "coach",
+        "murabbiy",
+        "мураббий",
+        "тренер",
+        "",
+        ""
+      ]
+    ],
+    [],
+    [],
+    []
+  ],
+  [],
+  [
+    [
+      "I",
+      "Fill in am, is or are.",
+      [],
+      [
+        [
+          "I … early.",
+          [
+            "am"
+          ],
+          false
+        ],
+        [
+          "The gate … open.",
+          [
+            "is"
+          ],
+          false
+        ],
+        [
+          "We … ready.",
+          [
+            "are"
+          ],
+          false
+        ]
+      ]
+    ],
+    [
+      "II",
+      "Write the short form.",
+      [],
+      [
+        [
+          "I am",
+          [
+            "I’m"
+          ],
+          false
+        ],
+        [
+          "We are",
+          [
+            "We’re"
+          ],
+          false
+        ]
+      ]
+    ]
+  ]
+]
